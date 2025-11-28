@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html> <!--Root Ancestor of all elements-->
+<head>
+  <title>LAB Activity #2 - DepEd Menu</title>
+</head>
+<body> <!--Ancestor of header, section, and footer-->
+  <header> <!--Parent of h1 and nav-->
+    <h1>Department of Education - DepEd Menu</h1> <!--CHild of Header-->
+
+    <nav id="deped-menu"> <!--parent and ancestor of ul-->
+      <ul><!--parent of multiple li--> 
+        <li><a href="#">Home</a></li> <!--sibling with other li-->
+
+        <li> <!--parent of a and ul, and child of outer ul-->
+          <a href="#">About</a> <!--child of li, subling of ul below-->
+          <ul> <!-- child of li, Parent and Ancestor of the nested <li> below -->
+            <li> <!-- child of the inner ul, Parent of a and another ul -->
+              <a href="#">Overview</a> <!-- child of this li, Sibling of next ul -->
+              <ul> <!-- child of previous li, Parent of its own li elements -->
+                <li><a href="#">History</a></li> <!-- child of the inner ul, and sibling of next <li> -->
+                <li><a href="#">Vision, Mission, Core Values, and Mandate</a></li> <!-- sibling of previous <li> -->
+              </ul>
+            </li>
+            <li> <!-- child of the same ul, sibling of previous li -->
+              <a href="#">Organizational Structure</a> <!--child of this li-->
+              <ul> <!--child of this li and parent of the two li below-->
+                <li><a href="#">Central Office Organizational Structure</a></li> <!--child and sibling-->
+                <li><a href="#">DepEd Executive Committee</a></li><!--sibling-->
+              </ul>
+            </li>
+            <li> 
+              <a href="#">DepEd Data Privacy</a> <!--child of this li-->
+              <ul> <!--child of this li and parent of li below-->
+                <li><a href="#">Data Privacy Notice</a></li> <!--child of ul-->
+              </ul>
+            </li>
+
+            <!--these three li are siblings under the same ul, child of ul-->
+            <li><a href="#">Citizen's Charter</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Attached Agencies</a></li>
+          </ul>
+        </li>
+
+        <li> <!--parent of a and ul, child of outermost ul-->
+          <a href="#">K to 12</a> <!--Third Menu, sibling of ul below-->
+          <ul> <!--child of li-->
+            <li> <!--parent of a and uli below-->
+              <a href="#">About</a> <!--child of li and sibling of uli-->
+              <ul> <!--child of li, parent of three li below-->
+                <!--These three li's are siblings-->
+                <li><a href="#">Features</a></li>
+                <li><a href="#">K to 12 Basic Education Curriculum</a></li>
+                <li><a href="#">Inter-Agency Joint Committee</a></li>
+              </ul>
+            </li>
+            <li><a href="#">MATATAG Curriculum</a></li> <!--child of outer li, sibling of li"about" inner li-->
+            <li> <!--parent of a and ul below-->
+              <a href="#">Assessments and Examinations</a> <!--child of li and sibling of ul below-->
+              <ul> <!--parent of four li below-->
+                <!--these four li's are siblings-->
+                <li><a href="#">ALS Accreditation and Equivalency Test</a></li>
+                <li><a href="#">Philippine Educational Placement Test</a></li>
+                <li><a href="#">Principals' Test</a></li>
+                <li><a href="#">Schools Division Superintendent's Examination</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Strengthened SHS Program</a></li><!--child of outer ul, sibling of other li-->
+          </ul>
+        </li>
+
+        <li> <!--parent of a and ul, child of outermost ul-->
+          <a href="#">Programs</a> <!--Fourth Menu, child of li, and sibling of the ul below-->
+          <ul> <!--child of li, parent and ancestor of multiple li-->
+            <li><a href="#">Learner Rights and Protection Office</a></li><!--child of ul, sibling of next ul-->
+            <li> <!--parent of a and uli-->
+              <a href="#">Partnerships</a> <!--child of li and sibling of ul below-->
+              <ul> <!--child of above li, and parent of these five li below-->
+                <!--these five li are siblings-->
+                <li><a href="#">About the Office</a></li>
+                <li><a href="#">Programs & Projects</a></li>
+                <li><a href="#">Issuances</a></li>
+                <li><a href="#">News & Media</a></li>
+                <li><a href="#">Get in Touch</a></li>
+              </ul>
+            </li>
+            <li><!--parent of a and nested ul below, child of outer ul-->
+              <a href="#">GAS Programs</a><!--child of li above, sibling of ul nested-->
+              <ul><!--child of li, parent of li above-->
+                <li><a href="#">List of Participating Schools</a></li><!--child of uli-->
+              </ul>
+            </li>
+            <li><a href="#">Bawat Bata Makababasa (BBM) Program</a></li><!--child of outer ul, sibling of other li-->
+            <li><a href="#">Adopt-a-school</a></li><!--child of outer ul-->
+          </ul>
+        </li>
+
+        <li><!--parent of a and ul, child of outermost ul-->
+          <a href="#">NEAP</a> <!--Fifth Menu, child of li, and sibling of ul below-->
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li> 
+              <a href="#">About Us</a>
+              <ul> <!--parent of nested li-->
+                <li>
+                  <a href="#">Overview</a><!--child of li above, sibling of ul-->
+                  <ul> <!--child of a above, parent of five li below-->
+                    <li><a href="#">History/Background and Context</a></li> <!--five li's siblings-->
+                    <li><a href="#">Vision, Mission and Core Values</a></li>
+                    <li><a href="#">NEAP Professional Development Framework</a></li>
+                    <li><a href="#">3 Year Road Map</a></li>
+                    <li><a href="#">Comprehensive Program Support</a></li>
+                  </ul>
+                </li>
+                <li><a href="#">NEAP Organizational Structure</a></li>
+                <!--child of about US ul, sibling of a href overview-->
+              </ul>
+            </li>
+            <li><!--parent of a, and ul below-->
+              <a href="#">Issuances</a><!--child of li-->
+              <ul><!--sibling of a above, and pareng of multiple li-->
+                <li><a href="#">NEAP DepEd Advisories</a></li>
+                <li><a href="#">NEAP DepEd Memorandums</a></li>
+                <li><a href="#">NEAP DepEd Orders</a></li>
+                <li><!--parent of a below, and nested ul-->
+                  <a href="#">Scholarships</a><!--child-->
+                  <ul><!--parent of two li's below-->
+                    <li><a href="#">International</a></li>
+                    <li><a href="#">Local</a></li>
+                    <!--two li's above are siblings-->
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><!--parent of a and ul-->
+              <a href="#">NEAP PD Programs</a><!--child-->
+              <ul><!--child of li above, parent of inner li-->
+                <li><a href="#">NEAP Core Program</a><!--child-->
+                  <ul><!--parent of six li's below-->
+                    <li><a href="#">Induction Program</a></li>
+                    <li><a href="#">Regular Programs</a></li>
+                    <li><a href="#">Subject Content Programs</a></li>
+                    <li><a href="#">Master Classes</a></li>
+                    <li><a href="#">MATATAG Curriculum Training</a></li>
+                    <li><a href="#">Special Program</a></li>
+                    <!--these six li's are child of ul and siblings-->
+                  </ul>
+                </li>
+                <li><a href="#">List of PD Program</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Scholarships</a></li>
+            <!--child of outer ul-->
+            <li><!--parent of a, and nested ul-->
+              <a href="#">NEAP Facility</a><!--child-->
+              <ul><!--parent of one li-->
+                <li><a href="#">NEAP Reservation</a></li><!--child-->
+              </ul>
+            </li>
+          </ul>
+        </li>
+
+        <li><!--parent of a below, and ul-->
+          <a href="#">Resources</a> <!--Sixth Menu,child of li, and sibling of ul below-->
+          <ul><!--child of li, parent of all inner li-->
+            <li>
+              <a href="#">Media</a> <!--child of this li, child of outer ul-->
+              <ul> <!--parent of multiple li-->
+                <li><a href="#">Official Statements</a></li>
+                <li><a href="#">Press Releases</a></li>
+                <li><a href="#">Public Advisories</a></li>
+                <li><a href="#">Stories</a></li>
+                <li><a href="#">Videos</a></li>
+                <li><a href="#">Photo Releases</a></li>
+                <!--all li's are children-->
+              </ul>
+            </li>
+            <li><!--parent of a issuances, and nested ul-->
+              <a href="#">Issuances</a><!--child of li-->
+              <ul><!--parent of six multiple li-->
+                <li><a href="#">DepEd Advisories</a></li>
+                <li><a href="#">DepEd Memorandum</a></li>
+                <li><a href="#">DepEd Orders</a></li>
+                <li><a href="#">Implementing Rules and Regulations</a></li>
+                <li><a href="#">Joint Memorandum Circular</a></li>
+                <li><a href="#">Office Orders</a></li>
+                <!--all six li's are children of ul and siblings-->
+              </ul>
+            </li>
+            <li><a href="#">DRRMS</a></li> <!--child of outer ul-->
+            <li><a href="#">DepEd TV</a></li>
+            <li><a href="#">Publications</a></li>
+            <li><a href="#">Open Educational Resources</a></li>
+            <li><a href="#">Climate Change Education</a></li>
+            <li><a href="#">E-Saliksik</a></li>
+            <li><!--parent of a project bukas, and nested ul-->
+              <a href="#">Project Bukas</a><!--child-->
+              <ul><!--parent-->
+                <li><a href="#">Machine Ready Files</a></li>
+                <li><a href="#">Paaralang Bukas</a></li>
+                <!--both children and siblings-->
+              </ul>
+            </li>
+            <li><a href="#">Q-BEDP</a></li>
+            <li><a href="#">Others</a></li>
+          </ul>
+        </li>
+
+        <li> <!--parent of a, and ul, childmost of the outmost ul-->
+          <a href="#">Procurement</a> <!--Seventh Menu, child of li, and sibling of ul below-->
+          <ul><!--parent-->
+            <li><a href="#">BAC Secretariat</a></li>
+            <li><a href="#">GPPB-TSO Consolidated Blacklisting Reports</a></li>
+            <!--children of ul and siblings-->
+          </ul>
+        </li>
+
+        <li> <!--parent of a contact us and ul-->
+          <a href="#">Contact Us</a> <!--Eight Menu, child of this li, and sibling of ul below-->
+          <ul><!--child of li above, parent of 4 li's below-->
+            <li><a href="#">Central Office Directory</a></li>
+            <li><a href="#">Regional & Division Offices Directory</a></li>
+            <li><a href="#">Feedback</a></li>
+            <li><a href="#">Client Satisfactory Survey</a></li>
+            <!--4 li's are children of ul and siblings-->
+          </ul>
+        </li>
+
+        <li><!--parent of a and ul-->
+          <a href="#">Regions</a> <!--Nineth Menu, child of li and sibling of ul-->
+          <ul><!--parent of all li's below-->
+            <li><a href="#">ARMM</a></li>
+            <li><a href="#">CAR</a></li>
+            <li><a href="#">Caraga</a></li>
+            <li><a href="#">NCR</a></li>
+            <li><a href="#">Region I</a></li>
+            <li><a href="#">Region II</a></li>
+            <li><a href="#">Region III</a></li>
+            <li><a href="#">Region IV-A</a></li>
+            <li><a href="#">Region IV-B</a></li>
+            <li><a href="#">Region V</a></li>
+            <li><a href="#">Region VI</a></li>
+            <li><a href="#">Region VII</a></li>
+            <li><a href="#">Region VIII</a></li>
+            <li><a href="#">Region IX</a></li>
+            <li><a href="#">Region X</a></li>
+            <li><a href="#">Region XI</a></li>
+            <li><a href="#">Region XII</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section> <!--Sibling of header and footer-->
+    <h2>HTML Document Tree Analysis</h2>
+    <p>
+      This simplified HTML code replicates the dropdown structure from the DepEd official website. 
+      It includes nested lists (&lt;ul&gt; and &lt;li&gt;) to represent submenus, excluding all CSS and JavaScript.
+    </p>
+  </section>
+
+<footer> <!--Sibling of header and section-->
+  <section> <!--CHild of footer-->
+    <h3>REPUBLIC OF THE PHILIPPINES</h3> <!--Child of section-->
+    <p>All content is in the public domain unless otherwise stated.</p> <!--Sibling of h3-->
+  </section>
+
+  <section><!--ancestor of h3, p, ul and child of footer-->
+    <h3>ABOUT GOVPH</h3><!--child of section, and sibling of p and ul-->
+    <p><!--child of section, sibling of h3 and ul-->
+      Learn more about the Philippine government, its structure, how government
+      works and the people behind it.
+    </p>
+    <ul><!--child of section, and parent od three li's -->
+      <li><a href="https://www.gov.ph/">GOV.PH</a></li>
+      <li><a href="https://www.gov.ph/data">Open Data Portal</a></li>
+      <li><a href="https://www.officialgazette.gov.ph/">Official Gazette</a></li>
+    </ul>
+  </section>
+
+  <section><!--ancestor and parent of h3, and ul. child of footer and sibling of first section-->
+    <h3>GOVERNMENT LINKS</h3><!--child of section, and sibling of ul-->
+    <ul><!--child of section, and parent of seven li's-->
+      <li><a href="https://op-proper.gov.ph/">Office of the President</a></li>
+      <li><a href="https://ovp.gov.ph/">Office of the Vice President</a></li>
+      <li><a href="https://senate.gov.ph/">Senate of the Philippines</a></li>
+      <li><a href="https://www.congress.gov.ph/">House of Representatives</a></li>
+      <li><a href="https://sc.judiciary.gov.ph/">Supreme Court</a></li>
+      <li><a href="https://ca.judiciary.gov.ph/">Court of Appeals</a></li>
+      <li><a href="https://sb.judiciary.gov.ph/">Sandiganbayan</a></li>
+      <!--children of ul, and seven li's are siblings-->
+    </ul>
+  </section>
+</footer>
+
+</body>
+</html>
