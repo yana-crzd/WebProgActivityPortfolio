@@ -1,0 +1,132 @@
+body {
+    font-family: 'Times New Roman', sans-serif; /*font style */
+    margin: 0;                           /* tanggal default left margin sa body */
+    background: url('images/background.png');
+    background-size: cover;
+    color: #010101;                 /*default color */
+}
+
+header {
+    background-color: #30731f;
+    color: white;               /*text color ng header*/
+    text-align: center;
+    padding: 20px 0;            /*padding sa taas at baba ng header*/
+}
+
+.page-container {
+    display: flex;          /*para magkatabi si sidebar and main content*/
+}
+
+.sidebar {
+    background-color: #30731f;
+    width: 100px;                   /*lapad ni sidebar*/
+    padding: 30px 40px;             /*space sa loob ni sidebar*/
+}
+
+.sidebar ul {
+    list-style: none;     /*tanggal default bullet*/
+    padding: 0;
+}
+
+.myContact{
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 20px 0;      /*space sa pagitan ng bawat menu item*/
+}
+
+.sidebar ul li a {
+    text-decoration: none;      /*tanggal yung underline na link*/
+    color: white;
+    font-weight: bold;
+}
+
+.sidebar ul li a:hover {
+    color: #a4f79c;          /*light green kapag hinover */
+    border-bottom: 2px solid #a4f79c;   /*underline effect*/
+}
+
+main {
+    padding: 30px; /*spacing ng menu at content */
+}
+
+section {
+    margin: 40px;        /*space ng bawat section sa box */
+    background-color: rgb(195, 251, 175);
+    padding: 25px;          /*spacing po sa loob ng box */
+    border-radius: 10px;   /*round yung corners ng box*/
+}
+
+.intro {
+    display: flex;   /*para magkatabi si image at text horizontally */
+    gap: 30px;   /*spacing sa pagitan ng image at text */
+}
+
+.profile-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #30731f;  /*green visible line around the picture*/
+}
+
+.highlight {
+    color: #30731f;    /*green text color*/
+    font-weight: bold;     
+}
+
+
+.button-container {
+    text-align: center;
+    margin-top: 40px;     /* space above the button */
+   
+}
+
+.button-container .btn {
+    font-size: 18px;        /*size ng button text */
+    padding: 12px 30px;     /* spacing sa loob ng button */
+    background-color: #30731f;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;      /*tanggalin yung underline*/
+}
+
+.button-container .btn:hover {
+    background-color: #45a049; /*naglight green kapag hinohover*/
+}
+
+
+.project-item {
+    background-color: #f4f4f4;    /*white tung box*/
+    border-radius: 10px;
+    text-align: center;         /*yung context and text po ay nasa gitna*/
+}
+
+.project-item img {
+    width: 80%;    /*kapal ng picture sa container*/
+    object-fit: cover;    /*mafifit ng image yung sizes*/
+    border-radius: 10px;
+    height: 150px;       /*height ng image*/
+}
+
+.project-gallery {
+    display: grid;
+    justify-content: center;  /*nakacenter si image*/
+}
+
+.project-gallery img,
+.project-item img {
+    border-radius: 10px;
+}
+
+.project-text, .about-text {
+    color: #30731f; 
+}
+
+footer {
+    background-color: #30731f;
+    color: white;       /*color white si text ni footer*/
+    text-align: center;   /*nakacenter si footer*/
+    padding: 10px;      /*spacing sa loob ng footer*/
+    width: 100%;      /*buong lapad ng footer sa page*/
+}
